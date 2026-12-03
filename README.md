@@ -14,8 +14,8 @@ Kaynak kod özel bir depodadır ve burada yayımlanmaz. Bu depoda uygulama kayna
 ## macOS (Apple Silicon ve Intel)
 
 1. Mac’inize uygun dosyayı indirin:
-   - Apple Silicon (M1/M2/M3/M4): [Derlify-1.2.0-mac-arm64.dmg](https://github.com/OzdKerem/derlify-releases/releases/download/mac-linux-v1.2.0/Derlify-1.2.0-mac-arm64.dmg) ya da [.zip](https://github.com/OzdKerem/derlify-releases/releases/download/mac-linux-v1.2.0/Derlify-1.2.0-mac-arm64.zip)
-   - Intel: [Derlify-1.2.0-mac-x86_64.dmg](https://github.com/OzdKerem/derlify-releases/releases/download/mac-linux-v1.2.0/Derlify-1.2.0-mac-x86_64.dmg) ya da [.zip](https://github.com/OzdKerem/derlify-releases/releases/download/mac-linux-v1.2.0/Derlify-1.2.0-mac-x86_64.zip)
+   - Apple Silicon (M1/M2/M3/M4): [Derlify-1.3.0-mac-arm64.dmg](https://github.com/OzdKerem/derlify-releases/releases/download/mac-linux-v1.3.0/Derlify-1.3.0-mac-arm64.dmg) ya da [.zip](https://github.com/OzdKerem/derlify-releases/releases/download/mac-linux-v1.3.0/Derlify-1.3.0-mac-arm64.zip)
+   - Intel: [Derlify-1.3.0-mac-x86_64.dmg](https://github.com/OzdKerem/derlify-releases/releases/download/mac-linux-v1.3.0/Derlify-1.3.0-mac-x86_64.dmg) ya da [.zip](https://github.com/OzdKerem/derlify-releases/releases/download/mac-linux-v1.3.0/Derlify-1.3.0-mac-x86_64.zip)
    - Hangisi? Sol üstteki  menüsü > «Bu Mac Hakkında»: «Çip: Apple M…» yazıyorsa Apple Silicon, «İşlemci: Intel» yazıyorsa Intel.
 2. DMG’yi açıp **Derlify**’ı **Uygulamalar** (Applications) klasörüne sürükleyin.
 3. **İlk açılış (Gatekeeper):** Uygulama Apple noter onaylı değildir, bu yüzden ilk açılışta macOS uyarı verir:
@@ -26,16 +26,16 @@ Kaynak kod özel bir depodadır ve burada yayımlanmaz. Bu depoda uygulama kayna
 
 ## Linux (x86_64)
 
-- **AppImage (önerilen):** [Derlify-1.2.0-x86_64.AppImage](https://github.com/OzdKerem/derlify-releases/releases/download/mac-linux-v1.2.0/Derlify-1.2.0-x86_64.AppImage)
+- **AppImage (önerilen):** [Derlify-1.3.0-x86_64.AppImage](https://github.com/OzdKerem/derlify-releases/releases/download/mac-linux-v1.3.0/Derlify-1.3.0-x86_64.AppImage)
   ```
-  chmod +x Derlify-1.2.0-x86_64.AppImage
-  ./Derlify-1.2.0-x86_64.AppImage
+  chmod +x Derlify-1.3.0-x86_64.AppImage
+  ./Derlify-1.3.0-x86_64.AppImage
   ```
   Açılmazsa FUSE 2 kitaplığını kurun: `sudo apt install libfuse2` (Ubuntu 24.04’te `libfuse2t64`).
-- **tar.gz:** [Derlify-1.2.0-linux-x86_64.tar.gz](https://github.com/OzdKerem/derlify-releases/releases/download/mac-linux-v1.2.0/Derlify-1.2.0-linux-x86_64.tar.gz)
+- **tar.gz:** [Derlify-1.3.0-linux-x86_64.tar.gz](https://github.com/OzdKerem/derlify-releases/releases/download/mac-linux-v1.3.0/Derlify-1.3.0-linux-x86_64.tar.gz)
   ```
-  tar xzf Derlify-1.2.0-linux-x86_64.tar.gz
-  cd Derlify-1.2.0 && ./kur.sh
+  tar xzf Derlify-1.3.0-linux-x86_64.tar.gz
+  cd Derlify-1.3.0 && ./kur.sh
   ```
   Uygulama menüsünde «Derlify» görünür (kaldırmak için `./kaldir.sh`; ayarlarınız ve günlükleriniz kalır).
 - Ubuntu 22.04+, Debian 12+, Fedora 36+ ve benzerlerinde çalışır.
