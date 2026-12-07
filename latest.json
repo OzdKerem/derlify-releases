@@ -1,7 +1,7 @@
 {
-    "notes":  "Kolay ve detaylı görünüm, adım özeti ve boş klasör taraması iyileştirmeleri.",
-    "page":  "https://github.com/OzdKerem/derlify-releases/releases/tag/v1.4.0",
-    "url":  "https://github.com/OzdKerem/derlify-releases/releases/download/v1.4.0/Derlify_Kurulum.zip",
-    "version":  "1.4.0",
-    "sha256":  "cd2e5b2489d2387981bfe1720395058b0987e5b70a1b1645c8fddf24a672f746"
+  "notes": "Kolay ve detayl\u0131 g\u00f6r\u00fcn\u00fcm, ad\u0131m \u00f6zeti ve bo\u015f klas\u00f6r taramas\u0131 iyile\u015ftirmeleri.",
+  "page": "https://github.com/OzdKerem/derlify-releases/releases/tag/v1.4.1",
+  "url": "https://github.com/OzdKerem/derlify-releases/releases/download/v1.4.1/Derlify_Kurulum.zip",
+  "version": "1.4.1",
+  "sha256": "6ca6255ad2bf8c13d88d1c8da36b87208fb565e3e614b630d827ceb04782aaf4"
 }
