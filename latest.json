@@ -1,7 +1,7 @@
 {
-  "version": "1.1.0",
-  "url": "https://github.com/OzdKerem/derli-toplu-releases/releases/download/v1.1.0/DerliToplu_Kurulum.zip",
-  "sha256": "86e8dc42d29493286bb609a223a88e2f69b3fd2ff33268a2db6da51f19e80844",
-  "notes": "Ayrıntılar için CHANGELOG",
-  "page": "https://github.com/OzdKerem/derli-toplu-releases/releases/tag/v1.1.0"
+    "notes":  "Kolay ve detaylı görünüm, adım özeti ve boş klasör taraması iyileştirmeleri.",
+    "page":  "https://github.com/OzdKerem/derlify-releases/releases/tag/v1.4.0",
+    "url":  "https://github.com/OzdKerem/derlify-releases/releases/download/v1.4.0/Derlify_Kurulum.zip",
+    "version":  "1.4.0",
+    "sha256":  "cd2e5b2489d2387981bfe1720395058b0987e5b70a1b1645c8fddf24a672f746"
 }
