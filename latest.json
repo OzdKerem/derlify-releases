@@ -1,7 +1,7 @@
 {
-  "version": "1.4.3",
-  "url": "https://github.com/OzdKerem/derlify-releases/releases/download/v1.4.3/Derlify_Kurulum.zip",
-  "sha256": "f911ec69ed8f0cde7d4ee1186dcba0e11d15ef57175bc40bedaec4f8e551d268",
-  "notes": "Düzenle sekmesinde üst üste binen düğmeler ve hayalet görüntüler giderildi (yüksek ekran ölçeklemesi). Ayrıntılar: CHANGELOG.",
-  "page": "https://github.com/OzdKerem/derlify-releases/releases/tag/v1.4.3"
+  "notes": "Kolay ve detayl\u0131 g\u00f6r\u00fcn\u00fcm, ad\u0131m \u00f6zeti ve bo\u015f klas\u00f6r taramas\u0131 iyile\u015ftirmeleri.",
+  "page": "https://github.com/OzdKerem/derlify-releases/releases/tag/v1.4.1",
+  "url": "https://github.com/OzdKerem/derlify-releases/releases/download/v1.4.1/Derlify_Kurulum.zip",
+  "version": "1.4.1",
+  "sha256": "6ca6255ad2bf8c13d88d1c8da36b87208fb565e3e614b630d827ceb04782aaf4"
 }
